@@ -1,0 +1,22 @@
+[project]
+name = "transformer-performance-anatomy"
+version = "0.1.0"
+description = "Benchmarking experiments for transformer inference performance"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch",
+  "transformers",
+  "accelerate"
+  "datasets",
+  "matplotlib",
+  "pandas",
+  "numpy"
+  "psutil"
+  "pyyaml",
+  "pytest",
+  "tqdm"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
